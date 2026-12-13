@@ -6,7 +6,7 @@ license = "MIT"
 modId = "ironssablecompat"
 version = "${mod_version}"
 displayName = "Iron's Spells x Sable Compat"
-description = "Fixes Iron's Spells teleport spells breaking on Sable/Aeronautics ships."
+description = "Fixes Iron's Spells teleportation, raycasting, and portals on Sable/Aeronautics contraptions, and adds weight-scaled Telekinesis support for contraptions."
 
 
 [[dependencies.ironssablecompat]]
@@ -26,6 +26,13 @@ side = "BOTH"
 [[dependencies.ironssablecompat]]
 modId = "sable"
 type = "optional"   # optional so the mod doesn't crash without Aeronautics
+versionRange = "[1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.ironssablecompat]]
+modId = "immersive_armors"
+type = "optional"
 versionRange = "[1,)"
 ordering = "AFTER"
 side = "BOTH"

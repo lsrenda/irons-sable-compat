@@ -3,6 +3,7 @@
   "minVersion": "0.8",
   "package": "com.lucciano.ironssablecompat.mixin",
   "compatibilityLevel": "JAVA_21",
+  "priority": 900,
   "refmap": "ironssablecompat.refmap.json",
   "mixins": [
     "UtilsMixin",
@@ -17,9 +18,15 @@
     "SubLevelContainerMixin",
     "SubLevelOccupancySavedDataMixin",
     "PortalFrameBlockEntityTeleportMixin",
+    "TelekinesisSpellMixin",
+    "EntityContraptionTrackingMixin",
     "accessor.SubLevelContainerAccess",
     "accessor.SubLevelHoldingChunkAccessor",
     "accessor.SubLevelHoldingChunkMapAccessor"
+  ],
+  "client": [
+    "client.PortalEntityClientMixin",
+    "compat.ImmersiveArmorsClientFixMixin"
   ],
   "injectors": {
     "defaultRequire": 1
